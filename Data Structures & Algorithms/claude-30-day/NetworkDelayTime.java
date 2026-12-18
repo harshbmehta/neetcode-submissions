@@ -7,10 +7,10 @@ import java.util.Map;
 import java.util.PriorityQueue;
 import java.util.Set;
 
-public class DijkstraAlgo {
+public class NetworkDelayTime {
     public int networkDelayTime(int[][] times, int n, int k) {
         Map<Integer, List<int[]>> edges = new HashMap<>();
-        
+
         for (int[] time : times) {
             edges.computeIfAbsent(time[0], item -> new ArrayList<>()).add(new int[] { time[1], time[2] });
         }

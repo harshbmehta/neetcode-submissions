@@ -17,10 +17,10 @@ public class KFrequentElements {
 
         for(int[] entry: freqMap.values()) {
             if(minHeap.size() < k) {
-                minHeap.add(entry);
+                minHeap.offer(entry);
             } else if(entry[0] > minHeap.peek()[0]) {
                 minHeap.poll();
-                minHeap.add(entry);
+                minHeap.offer(entry);
             }
         }
 
